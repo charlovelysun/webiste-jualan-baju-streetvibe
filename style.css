@@ -1,0 +1,325 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background: #0f0f0f;
+    color: white;
+}
+
+/* untuk header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(0, 245, 212, 0.2);
+}
+
+
+header h1 {
+    font-size: 40px;
+    color: #00f5d4;
+    letter-spacing: 1px;
+}
+
+
+ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+
+ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+
+    position: relative;
+    transition: 0.3s;
+}
+
+
+ul li a:hover {
+    color: #00f5d4;
+}
+
+
+ul li a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+
+    width: 0%;
+    height: 2px;
+
+    background: linear-gradient(to right, #00f5d4, #00bfff, #8a2be2);
+    transition: 0.3s;
+}
+
+ul li a:hover::after {
+    width: 100%;
+}
+
+/* akhir header */
+/* SECTION */
+section {
+    padding: 80px 40px;
+}
+
+/* untuk hero */
+.hero {
+    height: 90vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+
+    background: radial-gradient(circle at top, #111 0%, #000 80%);
+}
+
+.hero h2 {
+    font-size: 50px;
+    margin-bottom: 20px;
+
+    background: linear-gradient(45deg, #00f5d4, #00bfff, #8a2be2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+}
+
+.hero p {
+    font-size: 20px;
+    color: #ccc;
+    margin-bottom: 30px;
+}
+
+.hero-text a {
+    display: inline-block;
+
+    text-decoration: none;
+    padding: 12px 30px;
+
+    background: linear-gradient(45deg, #00f5d4, #00bfff, #8a2be2);
+    color: #000;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.hero-text a:hover {
+    box-shadow: 0 0 15px #00f5d4;
+    transform: translateY(-8px);
+}
+
+/* akhir hero  */
+
+/* untuk about */
+.about {
+    background: #0f0f0f;
+
+}
+
+.about-text h2 {
+    font-size: 50px;
+    margin-bottom: 20px;
+    position: relative;
+    text-align: center;
+    letter-spacing: 1px;
+    margin-bottom: 40px;
+}
+
+.about-text h2::before {
+    content: "";
+
+    width: 50%;
+    min-width: 80px;
+    max-width: 320px;
+    height: 4px;
+
+    background: linear-gradient(to right,
+            transparent,
+            #00f5d4,
+            #00bfff,
+            #8a2be2,
+            transparent);
+
+    position: absolute;
+    left: 50%;
+    bottom: -14px;
+    transform: translateX(-50%);
+
+    border-radius: 10px;
+    box-shadow: 0 0 12px rgba(0, 245, 212, 0.6);
+}
+
+.about-text {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.about-text p {
+    font-size: 20px;
+    color: #ccc;
+    margin-bottom: 30px;
+
+}
+
+
+.info-box {
+    display: flex;
+    gap: 20px;
+    flex-direction: row;
+    justify-content: center;
+    text-align: center;
+}
+
+.info-box div {
+    background: #111;
+    padding: 15px 25px;
+    border-radius: 12px;
+    border-bottom: 1px solid rgba(0, 245, 212, 0.2);
+    transition: 0.3s;
+    min-width: 220px;
+    backdrop-filter: blur(5px);
+}
+
+.info-box div:hover {
+    transform: translateY(-7px) scale(1.03);
+    box-shadow: 0 10px 25px rgba(0, 245, 212, 0.6);
+    border-color: #00f5d4;
+}
+
+/* akhir about */
+/* untuk product */
+.product {
+    background: #0f0f0f;
+}
+
+.product-text h2 {
+    font-size: 50px;
+    margin-bottom: 20px;
+    position: relative;
+    text-align: center;
+    letter-spacing: 1px;
+    margin-bottom: 40px;
+}
+
+.product-text h2::after {
+    content: "";
+    width: 120vh;
+    height: 5px;
+    background: linear-gradient(to right,
+            transparent,
+            #00f5d4,
+            #00bfff,
+            #8a2be2,
+            transparent);
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 5px;
+}
+
+.product-box {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    /* batasi lebar agar tidak melebar penuh */
+    margin: 0 auto;
+    /* pusatkan grid secara horizontal */
+    padding: 0 10px;
+    /* sedikit ruang samping di HP */
+}
+
+
+.product-card {
+    background: #111;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s;
+    transform-style: preserve-3d;
+}
+
+.image-box {
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.image-box img {
+    transition: 0.4s;
+}
+
+.product-card:hover .image-box img {
+    transform: scale(1.1);
+}
+
+
+.product-card h3 {
+    margin-bottom: 10px;
+}
+
+.product-card p {
+     color: #00f5d4;
+    margin-bottom: 15px;
+}
+
+.product-card:hover {
+    transform: rotateY(-10deg) scale(1.03);
+    box-shadow: 0 10px 25px rgba(0, 245, 212, 0.6);
+}
+
+.product-button {
+    display: inline-block;
+    margin-top: 20px;
+    background-color:#00f5d4;
+    padding: 12px 15px;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+    width: 70px;
+    font-size: 20px
+}
+
+.product-button:hover {
+    background-color:  #00f5d4;
+    transform: scale(1.1) translateY(-3px);
+}
+
+
+
+
+
+
+
+
+
+
+
+/* akhir product */
