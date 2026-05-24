@@ -222,8 +222,8 @@ section {
 
 .product-text h2::after {
     content: "";
-    width: 120vh;
-    height: 5px;
+    width: 80%;
+    max-width: 600px;
     background: linear-gradient(to right,
             transparent,
             #00f5d4,
@@ -297,29 +297,505 @@ section {
 .product-button {
     display: inline-block;
     margin-top: 20px;
-    background-color:#00f5d4;
-    padding: 12px 15px;
+    padding: 12px 28px;
+
+    background: linear-gradient(45deg, #00f5d4, #00bfff);
+    color: #000;
+
+    text-decoration: none;
+    border-radius: 30px;
+
+    font-size: 17px;
+    font-weight: bold;
+    letter-spacing: 1px;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.3s ease;
+}
+
+/* hover */
+.product-button:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 0 10px rgba(0, 245, 212, 0.5);
+}
+
+/* saat diklik */
+.product-button:active {
+    transform: scale(0.97);
+}
+/* akhir product */
+
+
+
+
+/* CONTACT */
+.contact {
+    background: #0f0f0f;
+    padding: 100px 40px;
+}
+
+/* title */
+.contact-text h2 {
+    font-size: 50px;
+    text-align: center;
+    margin-bottom: 50px;
+
+    position: relative;
+    letter-spacing: 1px;
+}
+
+.contact-text h2::after {
+    content: "";
+
+    width: 50%;
+    max-width: 350px;
+    min-width: 100px;
+
+    height: 4px;
+
+    background: linear-gradient(
+        to right,
+        transparent,
+        #00f5d4,
+        #00bfff,
+        #8a2be2,
+        transparent
+    );
+
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    border-radius: 10px;
+}
+
+/* box utama */
+.contact-box {
+    background: rgba(255,255,255,0.03);
+
+    border: 1px solid rgba(0,245,212,0.2);
+
+    border-radius: 20px;
+
+    padding: 40px;
+
+    max-width: 800px;
+    margin: 0 auto;
+
+    text-align: center;
+
+    backdrop-filter: blur(8px);
+
+    transition: 0.3s;
+}
+
+/* hover */
+.contact-box:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 0 15px rgba(0,245,212,0.3),
+        0 0 30px rgba(138,43,226,0.2);
+}
+
+/* text */
+.contact-box h3 {
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: white;
+    line-height: 1.6;
+}
+
+.contact-box p {
+    color: #ccc;
+    margin-top: 15px;
+    font-size: 18px;
+}
+
+/* button whatsapp */
+.contact-box a {
+    display: inline-block;
+
+    margin-top: 25px;
+    padding: 14px 30px;
+
+    background: linear-gradient(45deg, #25d366, #1ebe5d);
+
     color: white;
     text-decoration: none;
-    border-radius: 8px;
+
+    border-radius: 30px;
+
+    font-weight: bold;
+    font-size: 18px;
+
     transition: 0.3s;
-    width: 70px;
-    font-size: 20px
+}
+
+/* hover button */
+.contact-box a:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 0 15px rgba(37,211,102,0.6);
+}
+/* akhir contact */
+
+/* kotak belanjaan */
+/* kotak belanjaan */
+.cart-box {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(0,245,212,0.2);
+
+    border-radius: 20px;
+    padding: 30px;
+
+    max-width: 800px;
+    margin: 30px auto 0;
+
+    backdrop-filter: blur(8px);
+
+    transition: 0.3s;
+}
+
+.cart-box:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 0 15px rgba(0,245,212,0.3),
+        0 0 30px rgba(138,43,226,0.2);
+}
+
+.cart-box h3 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 25px;
+    color: white;
+}
+
+#cart-list {
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+#cart-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px;
+    margin-bottom: 12px;
+
+    background: #111;
+    border-radius: 12px;
+
+    border-left: 4px solid #00f5d4;
+
+    color: #fff;
+}
+
+#total-price {
+    text-align: center;
+
+    font-size: 22px;
+    font-weight: bold;
+
+    color: #00f5d4;
+
+    border-top: 1px solid rgba(0,245,212,0.2);
+    padding-top: 20px;
+}
+
+.product-button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background: black;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
 }
 
 .product-button:hover {
-    background-color:  #00f5d4;
-    transform: scale(1.1) translateY(-3px);
+    background: #333;
+}
+/* akhir kotak belnjaan  */
+/* unutk footer */
+footer {
+    background: #0a0a0a;
+
+    border-top: 1px solid rgba(0, 245, 212, 0.3);
+
+    padding: 30px 20px;
+
+    text-align: center;
+
+    box-shadow:
+        0 -5px 20px rgba(0, 245, 212, 0.08);
+}
+
+footer p {
+    color: #bdbdbd;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+footer span {
+    color: #00f5d4;
+    font-weight: bold;
+}
+/* akhir footer */
+/* =========================
+   RESPONSIVE TABLET
+========================= */
+@media (max-width: 992px) {
+
+    header {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    ul {
+        gap: 15px;
+    }
+
+    ul li a {
+        font-size: 16px;
+    }
+
+    .hero h2,
+    .about-text h2,
+    .product-text h2,
+    .contact-text h2 {
+        font-size: 40px;
+    }
+
+    .info-box {
+        flex-wrap: wrap;
+    }
+
+    .product-text h2::after {
+        width: 80%;
+    }
 }
 
 
+/* =========================
+   RESPONSIVE HP
+========================= */
+@media (max-width: 768px) {
+
+    section {
+        padding: 60px 20px;
+    }
+
+    /* Header */
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    ul li a {
+        font-size: 16px;
+    }
+
+    /* Hero */
+    .hero {
+        height: auto;
+        min-height: 80vh;
+        padding: 80px 20px;
+    }
+
+    .hero h2 {
+        font-size: 35px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    /* About */
+    .about-text h2 {
+        font-size: 35px;
+    }
+
+    .about-text p {
+        font-size: 17px;
+    }
+
+    .info-box {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .info-box div {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    /* Product */
+    .product-text h2 {
+        font-size: 35px;
+    }
+
+    .product-text h2::after {
+        width: 90%;
+    }
+
+    .product-box {
+        grid-template-columns: 1fr;
+    }
+
+    .image-box {
+        height: 250px;
+    }
+
+    /* Contact */
+    .contact-text h2 {
+        font-size: 35px;
+    }
+
+    .contact-box {
+        padding: 25px;
+    }
+
+    .contact-box h3 {
+        font-size: 18px;
+    }
+
+    .contact-box p {
+        font-size: 16px;
+    }
+
+    .contact-box a {
+        width: 100%;
+        text-align: center;
+    }
+
+    /* Cart */
+    .cart-box {
+        padding: 20px;
+    }
+
+    .cart-box h3 {
+        font-size: 24px;
+    }
+
+    #cart-list li {
+        flex-direction: column;
+        gap: 8px;
+        text-align: center;
+    }
+
+    #total-price {
+        font-size: 20px;
+    }
+}
 
 
+/* =========================
+   HP KECIL
+========================= */
+@media (max-width: 480px) {
 
+    header h1 {
+        font-size: 26px;
+    }
 
+    ul li a {
+        font-size: 14px;
+    }
 
+    .hero h2,
+    .about-text h2,
+    .product-text h2,
+    .contact-text h2 {
+        font-size: 28px;
+    }
 
+    .hero p,
+    .about-text p {
+        font-size: 15px;
+    }
 
+    .product-card {
+        padding: 15px;
+    }
 
+    .image-box {
+        height: 220px;
+    }
 
-/* akhir product */
+    .contact-box {
+        padding: 20px;
+    }
+
+    .contact-box h3 {
+        font-size: 16px;
+    }
+
+    .cart-box {
+        padding: 15px;
+    }
+}
+footer {
+    background: #0a0a0a;
+    border-top: 1px solid rgba(0, 245, 212, 0.3);
+
+    padding: 30px 20px;
+    text-align: center;
+
+    box-shadow: 0 -5px 20px rgba(0, 245, 212, 0.08);
+}
+
+footer p {
+    color: #bdbdbd;
+    font-size: 15px;
+    letter-spacing: 1px;
+    line-height: 1.6;
+}
+
+footer span {
+    color: #00f5d4;
+    font-weight: bold;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+    footer p {
+        font-size: 14px;
+    }
+}
+
+/* HP */
+@media (max-width: 480px) {
+    footer {
+        padding: 20px 10px;
+    }
+
+    footer p {
+        font-size: 13px;
+    }
+}
